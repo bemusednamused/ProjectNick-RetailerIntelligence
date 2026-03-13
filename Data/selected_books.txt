@@ -1,0 +1,11 @@
+# Put one selection per line.
+# Supported formats:
+#   isbn:9781234567890
+#   title:art of
+#   9781234567890
+#   exact or partial title text
+#
+# If this file is empty, script exports first results up to MAX_BOOKS.
+# Uncomment/edit lines below as examples:
+# isbn:9780500027895
+# title:painting

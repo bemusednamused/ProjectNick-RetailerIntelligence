@@ -1,0 +1,16 @@
+node_modules/
+
+# Local auth/secrets
+credentials.json
+token.json
+edelweiss_auth.json
+
+# Generated outputs
+Products.xlsx
+covers/
+Outputs/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
